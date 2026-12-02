@@ -1,11 +1,11 @@
 ---
 name: saes-python-api
-description: Use when writing, debugging, or refactoring Python code that imports `saes` (or `saes`) for benchmark loading, validation, hypothesis testing, or statistical pipelines.
+description: Use when writing, debugging, or refactoring Python code that imports `saes` for benchmark loading, validation, hypothesis testing, or statistical pipelines.
 ---
 
 # SAES Python Library (`saes`) — API Guide
 
-Target library: `saes >= 2.0.0` (`import saes`).
+Target library: `saes >= 2.1.0` (`import saes`).
 
 ## Installation Extras
 
@@ -42,7 +42,10 @@ cell = report.get(instance="ZDT1", metric="HV")
 ## Public Top-Level Functions (`saes.*`)
 
 - `saes.load(source) -> Dataset`
+- `saes.datasets`: `list_datasets() -> list[str]`, `describe_datasets() -> list[dict[str, str]]`, `load_dataset(name) -> Dataset`, `dataset_path(name) -> Path`, `load_metaheuristics() -> Dataset`, `load_zcat_benchmark() -> Dataset`, `load_ml_multidataset() -> Dataset`, `load_continuous_blackbox() -> Dataset`, `load_moo_indicators() -> Dataset`, `load_ml_benchmark() -> Dataset`, `load_continuous_optimization() -> Dataset`, `load_optimization_scores() -> Dataset`, `load_optimization_low_scale() -> Dataset`
 - `saes.validate(dataset: Dataset) -> ValidationReport`
+- `saes.inspect_csv(raw_csv: str) -> CSVInspectionResult`
+- `saes.repair_csv(raw_csv: str, column_mapping=None, cell_edits=None, drop_row_indices=None, drop_invalid_rows=False) -> CSVRepairResult`
 - `saes.analyze(dataset: Dataset, alpha: float = 0.05, generate_plots: bool = True, paired: bool = False) -> AnalysisReport`
 - `saes.explore(dataset: Dataset, metrics=None, algorithms=None, instances=None, alpha: float = 0.05) -> DataExplorationResult`
 - `saes.export_exploration(exploration, view_mode="reveal_metrics", export_format="csv", stat_format="mean_std", normality_filter="all", output_path=None) -> bytes`

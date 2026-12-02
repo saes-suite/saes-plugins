@@ -4,7 +4,8 @@
     "name": "SAES Team"
   },
   "metadata": {
-    "description": "Official Claude Code plugin marketplace for the SAES (Stochastic Algorithm Evaluation Suite) ecosystem."
+    "description": "Official Claude Code plugin marketplace for the SAES (Stochastic Algorithm Evaluation Suite) ecosystem.",
+    "license": "GPL-3.0-or-later"
   },
   "plugins": [
     {
