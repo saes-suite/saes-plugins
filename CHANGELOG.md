@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [Released]
+
+## [1.2.0] — 2026-12-02 (@rorro6787)
+
 ### Added
 
 - Documented all 9 bundled datasets in `saes.datasets` (`list_datasets`, `describe_datasets`, `load_dataset`, `dataset_path`, `load_metaheuristics`, `load_zcat_benchmark`, `load_ml_multidataset`, `load_continuous_blackbox`, `load_moo_indicators`, `load_ml_benchmark`, `load_continuous_optimization`, `load_optimization_scores`, `load_optimization_low_scale`), `saes.inspect_csv`, and `saes.repair_csv` in `saes-python-api/SKILL.md`.
@@ -15,8 +19,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Updated minimum target library floor in `saes-python-api/SKILL.md` to `saes >= 2.1.0` and fixed a minor duplicate-word typo in its frontmatter description.
-
-## [Released]
 
 ## [1.1.0] — 2026-11-27 (@rorro6787)
 
