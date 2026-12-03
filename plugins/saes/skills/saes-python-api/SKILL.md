@@ -108,7 +108,7 @@ Use `saes.statistics` when running specific tests on `groups: dict[str, np.ndarr
 - `saes.TableRendererRegistry` + `saes.TableRenderer` — Register custom table export formats.
 - `saes.PlotterRegistry` — Register custom plot generators.
 - `saes.PluginRegistry` (package `saes.plugins`) + `saes.SAESPlugin` + `saes.PluginManifest` — Discover and register built-in (e.g. `pareto`) or external domain plugins via `saes.plugins.discover()`, `saes.plugins.list_installed()`, `saes.plugins.get(id)`, and `saes.plugins.get_namespace(id)`.
-- **Built-in Pareto & EAF Plugin (`from saes.plugins import pareto`)**: `load_csv`, `load_directory`, `load_zip`, `load_reference_front`, `create_demo_collection`, `attainment`, `eaf_difference`, `coverage`, `plot(..., mode=..., show_reference=..., algorithms=..., legend_placement=..., title_mode=..., font_size=..., font_family=..., label_mode=..., bold_mode=..., show_grid=..., dark_theme=..., width_px=..., height_px=...)`, `export_plot`, and `FrontCollection.to_indicators_dataset() -> saes.Dataset`.
+- **Built-in Pareto & EAF Plugin (`from saes.plugins import pareto`)**: `list_bundled_collections`, `describe_bundled_collections`, `bundled_collection_path`, `load_bundled_collection`, `load_zdt_fronts` (2D ZDT1/ZDT3), `load_dtlz_fronts` (3D DTLZ2/DTLZ7), `load_csv`, `load_directory`, `load_zip`, `load_reference_front`, `create_demo_collection`, `attainment`, `eaf_difference`, `coverage`, `plot(..., mode=..., show_reference=..., algorithms=..., legend_placement=..., title_mode=..., font_size=..., font_family=..., label_mode=..., bold_mode=..., show_grid=..., dark_theme=..., width_px=..., height_px=...)`, `export_plot`, and `FrontCollection.to_indicators_dataset() -> saes.Dataset`.
 
 ## Exceptions (`saes.domain.exceptions`)
 
