@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Documented all 9 bundled datasets in `saes.datasets` (`list_datasets`, `describe_datasets`, `load_dataset`, `dataset_path`, `load_metaheuristics`, `load_zcat_benchmark`, `load_ml_multidataset`, `load_continuous_blackbox`, `load_moo_indicators`, `load_ml_benchmark`, `load_continuous_optimization`, `load_optimization_scores`, `load_optimization_low_scale`), `saes.inspect_csv`, and `saes.repair_csv` in `saes-python-api/SKILL.md`.
+- Documented the curated bundled Pareto front collection helpers in `saes.plugins.pareto` (`list_bundled_collections`, `describe_bundled_collections`, `bundled_collection_path`, `load_bundled_collection`, `load_zdt_fronts`, `load_dtlz_fronts`) in `saes-python-api/SKILL.md`.
 - Added explicit `GPL-3.0-or-later` license metadata to `.claude-plugin/marketplace.json` and `plugins/saes/.claude-plugin/plugin.json`.
 
 ### Fixed
