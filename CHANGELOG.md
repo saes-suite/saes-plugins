@@ -7,11 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [Released]
+
+## [1.4.0] — 2026-12-09 (@rorro6787)
+
 ### Added
 
 - Documented Apache Parquet loading support in `saes.load()` and the optional `saes[parquet]` (`pyarrow>=15.0.0`) installation extra in `saes-python-api/SKILL.md`.
-
-## [Released]
 
 ## [1.3.0] — 2026-12-03 (@rorro6787)
 
