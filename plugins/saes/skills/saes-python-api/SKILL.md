@@ -12,7 +12,8 @@ Target library: `saes >= 2.1.0` (`import saes`).
 - `pip install saes` — Core statistical library (NumPy, Pandas, Pydantic V2, SciPy, Statsmodels)
 - `pip install "saes[viz]"` — Adds Matplotlib, Seaborn, Plotly for `plot()` / `export_plot()`
 - `pip install "saes[api]"` — Adds FastAPI / Uvicorn REST server
-- `pip install "saes[all]"` — Full installation (`viz` + `api`)
+- `pip install "saes[parquet]"` — Adds PyArrow (`pyarrow>=15.0.0`) for Apache Parquet input files
+- `pip install "saes[all]"` — Full installation (`viz` + `api` + `parquet`)
 
 ## Standard End-to-End Pipeline
 
@@ -21,8 +22,8 @@ Always follow `load -> validate -> analyze/explore` when building scripts agains
 ```python
 import saes
 
-# 1. Load CSV (filepath or file-like buffer) -> Dataset
-dataset = saes.load("benchmark.csv")
+# 1. Load CSV or Parquet (filepath or file-like buffer; auto-detected) -> Dataset
+dataset = saes.load("benchmark.csv")  # or saes.load("benchmark.parquet")
 
 # 2. Validate structure, schema, and types -> ValidationReport
 report_val = saes.validate(dataset)
@@ -41,7 +42,7 @@ cell = report.get(instance="ZDT1", metric="HV")
 
 ## Public Top-Level Functions (`saes.*`)
 
-- `saes.load(source) -> Dataset`
+- `saes.load(source) -> Dataset` (auto-detects CSV and Apache Parquet via `.parquet`/`.pq` extension or `b"PAR1"` header)
 - `saes.datasets`: `list_datasets() -> list[str]`, `describe_datasets() -> list[dict[str, str]]`, `load_dataset(name) -> Dataset`, `dataset_path(name) -> Path`, `load_metaheuristics() -> Dataset`, `load_zcat_benchmark() -> Dataset`, `load_ml_multidataset() -> Dataset`, `load_continuous_blackbox() -> Dataset`, `load_moo_indicators() -> Dataset`, `load_ml_benchmark() -> Dataset`, `load_continuous_optimization() -> Dataset`, `load_optimization_scores() -> Dataset`, `load_optimization_low_scale() -> Dataset`
 - `saes.validate(dataset: Dataset) -> ValidationReport`
 - `saes.inspect_csv(raw_csv: str) -> CSVInspectionResult`
