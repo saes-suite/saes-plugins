@@ -54,9 +54,9 @@ cell = report.get(instance="ZDT1", metric="HV")
 - `saes.export_table(table_result, export_format="latex", ...) -> bytes`
 - `saes.plot(dataset, plot_type="boxplot", metric=None, instance=None, interactive=False, **kwargs) -> Figure`
 - `saes.export_plot(dataset, plot_type="boxplot", metric=None, instance=None, export_format="png", dpi=300, **kwargs) -> tuple[bytes, str, str]`
-- `saes.profiles(dataset, metric=None, alpha=0.05, max_tau=None, num_tau_points=60, paired=False, posthoc_correction="holm") -> PerformanceProfilesResult` (alias: `saes.compute_performance_profiles`)
+- `saes.profiles(dataset, metric=None, alpha=0.05, max_tau=None, num_tau_points=60, paired=False, posthoc_correction="holm", epsilon=1e-8, reference_optima=None) -> PerformanceProfilesResult` (alias: `saes.compute_performance_profiles`)
 - `saes.power(dataset, metric=None, alpha=0.05, target_power=0.80, target_effect_size=0.50, paired=False) -> PowerAnalysisResult` (alias: `saes.analyze_statistical_power`)
-- `saes.tost(x1, x2, low_eqbound, high_eqbound=None, alpha=0.05, paired=False, equal_var=False, ...) -> TOSTResult` (alias: `saes.tost_equivalence_test`)
+- `saes.tost(x1, x2, low_eqbound, high_eqbound=None, alpha=0.05, paired=False, equal_var=False, rho=None, ...) -> TOSTResult` (alias: `saes.tost_equivalence_test`)
 - `saes.compute_minimum_detectable_effect(n, target_power=0.80, alpha=0.05, paired=False) -> float`
 - `saes.reproducibility(dataset, metric=None, alpha=0.05, filename="dataset.csv", raw_csv=None) -> ReproducibilityResult` (alias: `saes.generate_reproducibility_artifacts`)
 
@@ -101,7 +101,7 @@ Use `saes.statistics` when running specific tests on `groups: dict[str, np.ndarr
   - `saes.statistics.bayesian_plackett_luce(dataset, metric, scope="all-instances", instance=None, num_samples=400, prior_alpha=1.0) -> BayesianPlackettLuceResult`
 - **Sensitivity (MDES) & Equivalence (TOST)**:
   - `saes.statistics.minimum_detectable_effect(n, target_power=0.80, alpha=0.05, paired=False) -> float`
-  - `saes.statistics.tost(x1, x2, low_eqbound, high_eqbound=None, alpha=0.05, paired=False, equal_var=False) -> TOSTResult`
+  - `saes.statistics.tost(x1, x2, low_eqbound, high_eqbound=None, alpha=0.05, paired=False, equal_var=False, rho=None) -> TOSTResult`
 
 ## Extensibility Registries & Python Plugins
 
