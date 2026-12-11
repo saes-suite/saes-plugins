@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [Released]
+
+## [1.4.1] — 2026-12-11 (@rorro6787)
+
 ### Added
 
 - Documented `epsilon` and `reference_optima` parameters on `saes.profiles()` / `saes.compute_performance_profiles()` and the Nadeau & Bengio correlation parameter `rho` on `saes.tost()` / `saes.statistics.tost()` in `saes-python-api/SKILL.md`.
@@ -14,8 +18,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Corrected the `rho` guidance for repeated $k$-fold cross-validation in `saes-methodology/SKILL.md` (`rho = 1/k = n_test / (n_train + n_test)`, e.g., `1/10` for 10-fold CV so that `rho / (1 - rho) = 1/9`).
-
-## [Released]
 
 ## [1.4.0] — 2026-12-09 (@rorro6787)
 
