@@ -32,7 +32,7 @@ Always validate with `saes.validate(dataset)` before running analyses or generat
 - **2 algorithms (explicitly paired, `paired=True`)**:
   1. Check Shapiro-Wilk normality on paired differences $x_1 - x_2$.
   2. If normal -> `saes.statistics.ttest_rel`; if non-normal -> `saes.statistics.wilcoxon`.
-  3. For repeated $k$-fold cross-validation, prefer `saes.statistics.bayesian_correlated_ttest(..., rho=n_test / n_train)`.
+  3. For repeated $k$-fold cross-validation, prefer `saes.statistics.bayesian_correlated_ttest(..., rho=1 / k)` (and `saes.tost(..., paired=True, rho=1 / k)` for equivalence), where $\rho = n_{\text{test}} / (n_{\text{train}} + n_{\text{test}}) = 1/k$ (e.g., `rho=1/10` for 10-fold CV so that $\rho / (1 - \rho) = 1/9$).
 - **>2 algorithms (single `(instance, metric)` cell)**:
   1. Normal + homoscedastic -> `saes.statistics.anova_oneway` + `saes.statistics.tukey_hsd` (or `saes.statistics.dunnett` vs. control).
   2. Normal + heteroscedastic -> `saes.statistics.anova_welch` + `saes.statistics.games_howell`.
