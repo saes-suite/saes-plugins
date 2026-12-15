@@ -7,11 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [Released]
+
+## [1.4.2] — 2026-12-15 (@rorro6787)
+
 ### Added
 
 - Documented jMetal `<instance>.<m>D` reference front matching in `pareto.load_directory()` and the `normalize: bool = True` parameter on `FrontCollection.to_indicators_dataset()` and `pareto.coverage()` in `saes-python-api/SKILL.md`.
-
-## [Released]
 
 ## [1.4.1] — 2026-12-11 (@rorro6787)
 
