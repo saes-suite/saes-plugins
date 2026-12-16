@@ -6,7 +6,7 @@
 
 Official Claude Code plugin marketplace and cross-agent skills repository for the **SAES (Stochastic Algorithm Evaluation Suite)** ecosystem.
 
-🌐 **Live Web App:** [https://khaos.uma.es/saes/](https://khaos.uma.es/saes/) · 📚 **Documentation:** [https://saes-suite.github.io/saes/](https://saes-suite.github.io/saes/)
+🌐 **Live Web App:** [https://khaos.uma.es/saes/](https://khaos.uma.es/saes/) · 📚 **Documentation:** [https://saes-suite.github.io/saes/](https://saes-suite.github.io/saes/) · 🖥️ **Umbrella Workspace:** [`saes-studio`](https://github.com/saes-suite/saes-studio)
 
 ## Included Plugins & Skills
 
